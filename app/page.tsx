@@ -78,9 +78,14 @@ function Nav() {
       }}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#" style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--dark)', letterSpacing: '-0.02em', lineHeight: 1 }}>
-          La Olla<br />
-          <span style={{ color: 'var(--ember)', fontSize: '0.9em' }}>Caliente</span>
+        <a href="#" style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700, color: 'var(--dark)', letterSpacing: '-0.02em', lineHeight: 1, display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
+          <div style={{ background: 'linear-gradient(135deg, var(--ember), var(--clay))', color: 'white', width: '38px', height: '38px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.3rem', transform: 'rotate(-8deg)', boxShadow: '0 4px 12px rgba(234,88,12,0.3)' }}>
+            🥘
+          </div>
+          <div>
+            La Olla<br />
+            <span style={{ color: 'var(--ember)', fontSize: '0.9em', letterSpacing: '0.02em' }}>Caliente</span>
+          </div>
         </a>
 
         {/* Desktop */}
@@ -148,59 +153,59 @@ function Hero() {
         Food Safety<br />Certified
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-16 md:py-24">
-        <div style={{ maxWidth: 720 }}>
-          {/* Tag */}
-          <div className="animate-fadeUp" style={{
-            display: 'inline-flex', alignItems: 'center', gap: 8,
-            background: 'rgba(234,88,12,0.1)', border: '1px solid rgba(234,88,12,0.25)',
-            borderRadius: '100px', padding: '0.35rem 1rem', marginBottom: '2rem',
-          }}>
-            <span style={{ width: 8, height: 8, borderRadius: '50%', background: 'var(--ember)', display: 'inline-block' }} className="animate-flame" />
-            <span style={{ fontFamily: 'var(--font-body)', fontSize: '0.78rem', fontWeight: 600, color: 'var(--ember)', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-              Based in Owerri • Interstate Coverage
-            </span>
-          </div>
+      <div className="max-w-4xl mx-auto px-6 py-16 md:py-24 flex flex-col items-center text-center relative z-10">
+        {/* Tag */}
+        <div className="animate-fadeUp" style={{
+          display: 'inline-flex', alignItems: 'center', gap: 8,
+          background: 'rgba(234,88,12,0.1)', border: '1px solid rgba(234,88,12,0.25)',
+          borderRadius: '100px', padding: '0.4rem 1.25rem', marginBottom: '2rem',
+        }}>
+          <span style={{ width: 8, height: 8, borderRadius: '50%', background: 'var(--ember)', display: 'inline-block' }} className="animate-flame" />
+          <span style={{ fontFamily: 'var(--font-body)', fontSize: '0.75rem', fontWeight: 700, color: 'var(--ember)', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
+            Based in Owerri • Interstate Coverage
+          </span>
+        </div>
 
-          <h1 className="animate-fadeUp-d1" style={{
-            fontFamily: 'var(--font-display)', fontWeight: 700, lineHeight: 1.05,
-            fontSize: 'clamp(3rem, 9vw, 7rem)', color: 'var(--dark)', letterSpacing: '-0.03em',
-            marginBottom: '0.5rem',
-          }}>
-            Where Every<br />
-            <em style={{ fontStyle: 'italic', color: 'var(--ember)' }}>Meal</em> Tells a{' '}
-            <span className="shimmer-text">Story</span>
-          </h1>
+        <h1 className="animate-fadeUp-d1" style={{
+          fontFamily: 'var(--font-display)', fontWeight: 700, lineHeight: 1.05,
+          fontSize: 'clamp(3.5rem, 8vw, 6.5rem)', color: 'var(--dark)', letterSpacing: '-0.02em',
+          marginBottom: '1rem',
+        }}>
+          Where Every Meal<br />
+          Tells a <em style={{ fontStyle: 'italic', color: 'var(--ember)' }}>Story</em>
+        </h1>
 
-          <p className="animate-fadeUp-d2" style={{
-            fontFamily: 'var(--font-body)', fontSize: 'clamp(1rem, 2vw, 1.2rem)',
-            color: 'var(--warm-mid)', lineHeight: 1.75, maxWidth: 520, marginTop: '1.5rem', marginBottom: '2.5rem',
-          }}>
-            La Olla Caliente is Owerri's premier food service and culinary school — passionate about quality meals, great presentation, impeccable service, and the highest standards of food hygiene.
-          </p>
+        <p className="animate-fadeUp-d2" style={{
+          fontFamily: 'var(--font-body)', fontSize: 'clamp(1rem, 2vw, 1.15rem)',
+          color: 'var(--warm-mid)', lineHeight: 1.8, maxWidth: 640, marginTop: '1rem', marginBottom: '2.5rem',
+        }}>
+          La Olla Caliente is Owerri's premier food service and culinary school — passionate about quality meals, great presentation, impeccable service, and the highest standards of food hygiene.
+        </p>
 
-          <div className="animate-fadeUp-d3 flex flex-wrap gap-4">
-            <a href="#contact"
-              style={{ background: 'var(--dark)', color: 'var(--cream)', fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: '0.95rem', padding: '0.875rem 2rem', borderRadius: '100px', textDecoration: 'none', letterSpacing: '0.02em', boxShadow: '0 4px 20px rgba(26,15,10,0.25)' }}
-              className="hover:bg-clay-700 transition-colors"
-            >Book a Service</a>
-            <a href="https://wa.me/2348035904687" target="_blank" rel="noopener noreferrer"
-              style={{ background: 'transparent', color: 'var(--ember)', fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: '0.95rem', padding: '0.875rem 2rem', borderRadius: '100px', textDecoration: 'none', letterSpacing: '0.02em', border: '2px solid var(--ember)', display: 'flex', alignItems: 'center', gap: 8 }}
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.12.548 4.112 1.51 5.845L0 24l6.335-1.652A11.956 11.956 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.375l-.36-.213-3.76.98 1.01-3.668-.234-.376A9.818 9.818 0 1112 21.818z"/></svg>
-              Chat on WhatsApp
-            </a>
-          </div>
+        <div className="animate-fadeUp-d3 flex flex-wrap gap-4 justify-center">
+          <a href="#contact"
+            style={{ background: 'var(--ember)', color: '#fff', fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: '0.95rem', padding: '0.875rem 2.25rem', borderRadius: '100px', textDecoration: 'none', letterSpacing: '0.02em', boxShadow: '0 8px 24px rgba(234,88,12,0.35)', transition: 'transform 0.2s, background 0.2s' }}
+            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.background = 'var(--clay)' }}
+            onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.background = 'var(--ember)' }}
+          >Book a Service</a>
+          <a href="https://wa.me/2348035904687" target="_blank" rel="noopener noreferrer"
+            style={{ background: '#fff', color: 'var(--dark)', fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: '0.95rem', padding: '0.875rem 2.25rem', borderRadius: '100px', textDecoration: 'none', letterSpacing: '0.02em', border: '1px solid rgba(26,15,10,0.1)', display: 'flex', alignItems: 'center', gap: 8, boxShadow: '0 4px 12px rgba(0,0,0,0.05)', transition: 'transform 0.2s, background 0.2s' }}
+            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.background = 'rgba(253,246,236,1)' }}
+            onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.background = '#fff' }}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.12.548 4.112 1.51 5.845L0 24l6.335-1.652A11.956 11.956 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.375l-.36-.213-3.76.98 1.01-3.668-.234-.376A9.818 9.818 0 1112 21.818z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
 
-          {/* Address chip */}
-          <div className="animate-fadeUp-d4" style={{ marginTop: '3rem', display: 'flex', alignItems: 'center', gap: 8 }}>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ember)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
-            </svg>
-            <span style={{ fontFamily: 'var(--font-body)', fontSize: '0.82rem', color: 'var(--warm-mid)', letterSpacing: '0.02em' }}>
-              97 Works Layout Rd, Owerri 460108, Imo State • Akazuru Estate
-            </span>
-          </div>
+        {/* Address chip */}
+        <div className="animate-fadeUp-d4" style={{ marginTop: '3.5rem', display: 'flex', alignItems: 'center', gap: 8, background: 'rgba(255,255,255,0.6)', padding: '0.6rem 1.25rem', borderRadius: '100px', border: '1px solid rgba(26,15,10,0.05)' }}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ember)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span style={{ fontFamily: 'var(--font-body)', fontSize: '0.82rem', color: 'var(--warm-mid)', letterSpacing: '0.02em', fontWeight: 500 }}>
+            97 Works Layout Rd, Owerri 460108, Imo State • Akazuru Estate
+          </span>
         </div>
       </div>
 
@@ -410,12 +415,12 @@ function Gallery() {
 
   // Visual placeholders with warm food-themed gradients & labels
   const cells = [
-    { label: 'Event Catering', emoji: '🍽️', bg: 'linear-gradient(135deg, #92400e, #d97706)', size: 'large' },
-    { label: 'Culinary Training', emoji: '👨‍🍳', bg: 'linear-gradient(135deg, #b45309, #ea580c)', size: 'normal' },
-    { label: 'Food Trays', emoji: '🫙', bg: 'linear-gradient(135deg, #dc2626, #b91c1c)', size: 'normal' },
-    { label: 'Meals in Bowls', emoji: '🥘', bg: 'linear-gradient(135deg, #9a3412, #c2410c)', size: 'wide' },
-    { label: 'Food Boxes', emoji: '📦', bg: 'linear-gradient(135deg, #7c2d12, #92400e)', size: 'normal' },
-    { label: 'Lunch Packs', emoji: '🌤️', bg: 'linear-gradient(135deg, #ea580c, #f97316)', size: 'normal' },
+    { label: 'Event Catering', img: 'https://images.unsplash.com/photo-1555244162-803834f70033?w=800&q=80' },
+    { label: 'Culinary Training', img: 'https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80' },
+    { label: 'Food Trays', img: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80' },
+    { label: 'Meals in Bowls', img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80' },
+    { label: 'Food Boxes', img: 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&q=80' },
+    { label: 'Lunch Packs', img: 'https://images.unsplash.com/photo-1572449043416-55f4685c9bb7?w=600&q=80' },
   ]
 
   return (
@@ -437,31 +442,28 @@ function Gallery() {
         </div>
 
         {/* Mosaic grid */}
-        <div className="grid grid-cols-2 md:grid-cols-6 gap-3 auto-rows-[200px]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[240px]">
           {cells.map((cell, i) => (
             <div
               key={i}
-              className={`section-reveal ${visible ? 'visible' : ''} ${i === 0 || i === 3 ? 'col-span-2 md:col-span-3' : 'col-span-1'}`}
+              className={`section-reveal ${visible ? 'visible' : ''} ${i === 0 || i === 3 ? 'md:col-span-2' : 'md:col-span-1'} ${i === 3 ? 'sm:col-span-2' : ''}`}
               style={{
                 transitionDelay: `${i * 0.08}s`,
-                background: cell.bg,
-                borderRadius: 16,
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: 8,
+                borderRadius: 20,
                 cursor: 'pointer',
                 overflow: 'hidden',
                 position: 'relative',
-                transition: 'transform 0.3s ease, filter 0.3s ease, opacity 0.9s ease',
+                transition: 'transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s ease',
+                boxShadow: '0 4px 20px rgba(0,0,0,0.08)',
               }}
-              onMouseEnter={e => { e.currentTarget.style.transform = 'scale(1.02)'; e.currentTarget.style.filter = 'brightness(1.1)' }}
-              onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.filter = '' }}
+              onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-6px)'; e.currentTarget.style.boxShadow = '0 16px 40px rgba(234,88,12,0.2)' }}
+              onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.08)' }}
             >
-              <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at 30% 30%, rgba(255,255,255,0.12) 0%, transparent 60%)' }} />
-              <span style={{ fontSize: i === 0 || i === 3 ? '3.5rem' : '2.5rem', position: 'relative', zIndex: 1 }}>{cell.emoji}</span>
-              <span style={{ fontFamily: 'var(--font-display)', fontSize: i === 0 || i === 3 ? '1.3rem' : '0.95rem', fontWeight: 700, color: '#fff', textAlign: 'center', position: 'relative', zIndex: 1, letterSpacing: '-0.01em' }}>{cell.label}</span>
+              <img src={cell.img} alt={cell.label} style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.7s ease' }} onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.05)'} onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'} />
+              <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(26,15,10,0.85) 0%, transparent 50%)', pointerEvents: 'none' }} />
+              <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: '1.5rem', pointerEvents: 'none', display: 'flex', alignItems: 'flex-end' }}>
+                <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', fontWeight: 700, color: '#fff', letterSpacing: '0.02em', textShadow: '0 2px 8px rgba(0,0,0,0.4)', lineHeight: 1.1 }}>{cell.label}</span>
+              </div>
             </div>
           ))}
         </div>
@@ -674,11 +676,16 @@ function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
           <div>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', fontWeight: 700, color: 'var(--cream)', letterSpacing: '-0.02em', lineHeight: 1 }}>
-              La Olla<br />
-              <span style={{ color: 'var(--ember)' }}>Caliente</span>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.75rem', fontWeight: 700, color: 'var(--cream)', letterSpacing: '-0.02em', lineHeight: 1, display: 'flex', alignItems: 'center', gap: '12px' }}>
+              <div style={{ background: 'linear-gradient(135deg, var(--ember), var(--clay))', color: 'white', width: '42px', height: '42px', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.4rem', transform: 'rotate(-8deg)' }}>
+                🥘
+              </div>
+              <div>
+                La Olla<br />
+                <span style={{ color: 'var(--ember)', fontSize: '0.9em', letterSpacing: '0.02em' }}>Caliente</span>
+              </div>
             </div>
-            <p style={{ fontFamily: 'var(--font-body)', fontSize: '0.8rem', color: 'rgba(253,246,236,0.4)', marginTop: '0.5rem' }}>Quality • Hygiene • Presentation</p>
+            <p style={{ fontFamily: 'var(--font-body)', fontSize: '0.8rem', color: 'rgba(253,246,236,0.4)', marginTop: '1rem' }}>Quality • Hygiene • Presentation</p>
           </div>
 
           <div style={{ display: 'flex', gap: '1.5rem' }}>
